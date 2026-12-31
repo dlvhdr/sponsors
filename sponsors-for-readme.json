@@ -165,6 +165,15 @@
       "image": "https://avatars.githubusercontent.com/u/7026198?u=5b76b661dba1677a00ae40a83f19c42250b81f5a\u0026v=4",
       "tier": "backer",
       "monthly_usd": 1
+    },
+    {
+      "name": "VibeDoctor",
+      "id": "VibeDoctor-io",
+      "source": "github",
+      "website": "https://vibedoctor.io",
+      "image": "https://avatars.githubusercontent.com/u/276422340?u=b690177ae23ff72a469e9d7cfac00fffb7bae7f8\u0026v=4",
+      "tier": "backer",
+      "monthly_usd": 1
     }
   ]
 }
